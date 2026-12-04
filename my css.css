@@ -1,0 +1,29 @@
+ul{
+    list-style-type: none;
+
+}
+ *{
+   margin: 0;
+   padding: 0;
+}
+ul li a{text-decoration: none;
+font-size: 16px;
+font-family: Arial;
+color: rgb(0, 0, 12);
+font-weight: 200px;
+padding: 0px 50px;
+display: block;
+
+}
+ul li{
+    display: inline-block;line-height: 100px;
+  
+}
+nav{width: 100vw;
+height:100vh;
+background: linear-gradient(to right,rgb(148, 15, 160),rgb(145, 202, 202)); 
+border-radius: 6px;
+border-style: outset;
+border-color: black;}
+ul li a:hover{color: aqua; background-color: blueviolet;}
+
